@@ -12,3 +12,4 @@ The system follows a Client-Server model:
 1.  **Server:** Ollama hosting the Llama 3.2 3B model.
 2.  **Client:** Python script (`chatbot.py`) communicating via REST API.
 3.  **Data Flow:** Query -> Prompt Template -> Ollama API -> Generated Response -> Results Log.
+
