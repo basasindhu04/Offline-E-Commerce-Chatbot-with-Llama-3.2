@@ -29,3 +29,4 @@ The **Llama 3.2 3B** model is exceptionally capable for its size (2.0GB). It han
 
 **Limitations:** The model currently "hallucinates" policy details because it doesn't have access to a real company handbook.
 **Next Steps:** I would implement **RAG (Retrieval-Augmented Generation)** to allow the model to search a database of real store policies before answering.
+
